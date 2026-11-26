@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-label="Jacobrakai">
+  <title>Jacobrakai</title>
+  <!-- Set in Fraunces 600; falls back to a system serif where Fraunces is not installed. Convert text to outlines before sending to print. -->
+  <circle cx="60" cy="72" r="26" fill="#E0703A"/>
+  <text x="104" y="104" font-family="Fraunces, 'Iowan Old Style', Georgia, serif" font-weight="600" font-size="88" letter-spacing="-2" fill="#EFE7DA">Jacobrakai</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Jacobrakai mark, light background">
+  <title>Jacobrakai</title>
+  <rect width="256" height="256" rx="56" fill="#EFE7DA"/>
+  <circle cx="158" cy="104" r="46" fill="#E0703A"/>
+  <rect x="40" y="196" width="176" height="6" rx="3" fill="#14110F" opacity=".28"/>
+  <path d="M96 52h76v22h-26v74c0 30-19 48-47 48-17 0-31-7-41-20l19-15c6 8 12 12 21 12 13 0 22-9 22-26V74H96z" fill="#14110F"/>
+</svg>
