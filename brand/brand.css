@@ -1,12 +1,12 @@
 /* Jacobrakai brand tokens and shared styles for press.html, links.html, brand.html */
 :root {
-  --ink: #14110F;
-  --char: #1F1A17;
-  --bone: #EFE7DA;
-  --dusk: #A89F93;
-  --ember: #E0703A;
-  --moss: #8C9A76;
-  --line: rgba(239, 231, 218, 0.14);
+  --ink: #241A11;
+  --char: #3E2925;
+  --bone: #F6D5BB;
+  --dusk: #C4A893;
+  --ember: #E0732E;
+  --moss: #679D9F;
+  --line: rgba(246, 213, 187, 0.14);
   --display: "Fraunces", "Iowan Old Style", Georgia, serif;
   --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -35,7 +35,8 @@ p { margin: 0; }
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
   padding: 20px 0; border-bottom: 1px solid var(--line);
 }
-.brand { display: inline-flex; align-items: center; gap: 12px; color: var(--bone); text-decoration: none; font: 600 1.25rem/1 var(--display); }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--bone); text-decoration: none; font: 800 1.3rem/1 var(--body); letter-spacing: -0.045em; text-transform: lowercase; }
+.wordmark { font-family: var(--body); font-weight: 800; letter-spacing: -0.045em; text-transform: lowercase; }
 .brand img { width: 36px; height: 36px; }
 .top nav { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.9rem; }
 .top nav a { color: var(--dusk); text-decoration: none; padding: 6px 0; }
@@ -53,3 +54,5 @@ section > .eyebrow + h2 { margin-top: 10px; }
 .btn.ghost:hover { border-color: var(--bone); color: var(--bone); background: transparent; }
 footer { padding: 32px 0 56px; color: var(--dusk); font-size: 0.875rem; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+:root { --rust: #CB7842; --tan: #DFA362; --sun: #F7B956; }

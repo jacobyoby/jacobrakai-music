@@ -1,15 +1,15 @@
 /* Jacobrakai Music
-   Warm, plainspoken, paper-and-ember on a dark ground. */
+   Warm, plainspoken, Fox Orange and Ink, from the jacobrakai brand sheet. */
 
 :root {
   /* Brand tokens */
-  --ink: #14110F;   /* page background */
-  --char: #1F1A17;  /* raised surfaces */
-  --bone: #EFE7DA;  /* primary text */
-  --dusk: #A89F93;  /* secondary text */
-  --ember: #E0703A; /* accent */
-  --moss: #8C9A76;  /* quiet secondary accent */
-  --line: rgba(239,231,218,0.14); /* hairlines */
+  --ink: #241A11;   /* page background */
+  --char: #3E2925;  /* raised surfaces */
+  --bone: #F6D5BB;  /* primary text */
+  --dusk: #C4A893;  /* secondary text */
+  --ember: #E0732E; /* accent */
+  --moss: #679D9F;  /* quiet secondary accent */
+  --line: rgba(246,213,187,0.14); /* hairlines */
 
   --display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -133,7 +133,7 @@ ol, ul { padding: 0; list-style: none; }
 .btn:active { transform: translateY(0); }
 .btn:focus-visible { outline-color: var(--bone); border-radius: 999px; }
 
-.btn--ghost { background: transparent; color: var(--bone); border-color: rgba(239,231,218,.45); }
+.btn--ghost { background: transparent; color: var(--bone); border-color: rgba(246,213,187,.45); }
 .btn--ghost:hover { background: var(--bone); color: var(--ink); }
 .btn--ghost:focus-visible { outline-color: var(--ember); }
 
@@ -145,7 +145,7 @@ ol, ul { padding: 0; list-style: none; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(20,17,15,.86);
+  background: rgba(36,26,17,.86);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
@@ -183,8 +183,8 @@ ol, ul { padding: 0; list-style: none; }
   position: relative;
   padding-top: clamp(40px, 8vw, 96px);
   background:
-    radial-gradient(90% 70% at 85% 0%, rgba(224,112,58,.16), transparent 60%),
-    radial-gradient(60% 50% at 0% 100%, rgba(140,154,118,.08), transparent 70%);
+    radial-gradient(90% 70% at 85% 0%, rgba(224,115,46,.16), transparent 60%),
+    radial-gradient(60% 50% at 0% 100%, rgba(103,157,159,.08), transparent 70%);
 }
 .hero__eyebrow::before {
   content: "";
@@ -267,7 +267,7 @@ ol, ul { padding: 0; list-style: none; }
   font: 500 .82rem/1 var(--body);
   cursor: pointer;
 }
-.motion:hover { color: var(--bone); border-color: rgba(239,231,218,.4); }
+.motion:hover { color: var(--bone); border-color: rgba(246,213,187,.4); }
 
 /* ---------- Player ---------- */
 
@@ -289,7 +289,7 @@ ol, ul { padding: 0; list-style: none; }
 .player__glow::after {
   content: "";
   position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(31,26,23,.55), var(--char) 92%);
+  background: linear-gradient(180deg, rgba(62,41,37,.55), var(--char) 92%);
 }
 .player__grid {
   display: grid;
@@ -332,7 +332,7 @@ ol, ul { padding: 0; list-style: none; }
   width: 8px; height: 8px;
   border-radius: 50%;
   background: var(--ember);
-  box-shadow: 0 0 0 0 rgba(224,112,58,.6);
+  box-shadow: 0 0 0 0 rgba(224,115,46,.6);
 }
 .player__title {
   margin-top: 14px;
@@ -353,7 +353,7 @@ ol, ul { padding: 0; list-style: none; }
   align-items: center;
   min-height: 42px;
   padding: 0 16px;
-  border: 1px solid rgba(239,231,218,.3);
+  border: 1px solid rgba(246,213,187,.3);
   border-radius: 999px;
   font-size: .9rem;
   font-weight: 500;
@@ -365,7 +365,7 @@ ol, ul { padding: 0; list-style: none; }
   margin-top: 22px;
   padding: 12px 14px;
   border-left: 2px solid var(--moss);
-  background: rgba(20,17,15,.5);
+  background: rgba(36,26,17,.5);
   color: var(--dusk);
   font-size: .88rem;
 }
@@ -525,7 +525,7 @@ ol, ul { padding: 0; list-style: none; }
   font-weight: 500;
   color: var(--bone);
   text-decoration: underline;
-  text-decoration-color: rgba(239,231,218,.3);
+  text-decoration-color: rgba(246,213,187,.3);
   text-underline-offset: .25em;
   transition: color .2s, text-decoration-color .2s;
 }
@@ -541,7 +541,7 @@ ol, ul { padding: 0; list-style: none; }
   aspect-ratio: 1 / 1;
   align-self: flex-start;
   padding: clamp(14px, 2vw, 22px);
-  border: 1px dashed rgba(239,231,218,.35);
+  border: 1px dashed rgba(246,213,187,.35);
   border-radius: var(--radius);
   text-decoration: none;
   transition: background-color .25s, border-color .25s, color .25s;
@@ -635,9 +635,9 @@ ol, ul { padding: 0; list-style: none; }
   line-height: 1;
   letter-spacing: -.035em;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(239,231,218,.3);
+  -webkit-text-stroke: 1px rgba(246,213,187,.3);
 }
-@supports not (-webkit-text-stroke: 1px #000) { .foot__name { color: rgba(239,231,218,.25); } }
+@supports not (-webkit-text-stroke: 1px #000) { .foot__name { color: rgba(246,213,187,.25); } }
 .foot__links { display: flex; flex-wrap: wrap; gap: 2px 24px; }
 .foot__links a {
   display: inline-flex;
@@ -674,8 +674,8 @@ ol, ul { padding: 0; list-style: none; }
 }
 
 @keyframes pulse {
-  70% { box-shadow: 0 0 0 9px rgba(224,112,58,0); }
-  100% { box-shadow: 0 0 0 0 rgba(224,112,58,0); }
+  70% { box-shadow: 0 0 0 9px rgba(224,115,46,0); }
+  100% { box-shadow: 0 0 0 0 rgba(224,115,46,0); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -689,4 +689,18 @@ ol, ul { padding: 0; list-style: none; }
 @media print {
   body::before, .top, .marquee, .hero__foot, .player__frame, .player__glow { display: none; }
   body { background: #fff; color: #000; }
+}
+
+/* Brand sheet alignment: wordmark is lowercase Inter 800, with the fox mark */
+.top__mark, .hero__name, .foot__name {
+  font-family: var(--body);
+  font-weight: 800;
+  text-transform: lowercase;
+  letter-spacing: -0.045em;
+  font-variation-settings: normal;
+}
+.top__mark { display: inline-flex; align-items: center; gap: 10px; }
+.top__mark::before {
+  content: ""; width: 30px; height: 30px; flex: none;
+  background: url("brand/mark-on-dark.svg") center / contain no-repeat;
 }

@@ -11,7 +11,7 @@
 <link rel="icon" type="image/svg+xml" href="brand/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="brand/brand.css">
 <style>
   .hero { padding: 72px 0 56px; }
@@ -44,7 +44,7 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="index.html"><img src="brand/mark.svg" alt="" width="36" height="36">Jacobrakai</a>
+    <a class="brand" href="index.html"><img src="brand/mark-on-dark.svg" alt="" width="36" height="36">Jacobrakai</a>
     <nav aria-label="Site">
       <a href="index.html">Music</a>
       <a href="press.html">Press kit</a>
@@ -54,36 +54,38 @@
 
   <main>
     <div class="hero">
-      <p class="eyebrow">Brand guide · v1</p>
-      <h1>Warm, plain, handmade.</h1>
+      <p class="eyebrow">Brand guide · v2 · built from the jacobrakai brand sheet</p>
+      <h1>Fox Orange and Ink.</h1>
       <p>How Jacobrakai looks and sounds everywhere a listener meets the music: the website, YouTube, streaming profiles, cover art and posts.</p>
     </div>
 
     <section aria-labelledby="idea-h">
       <p class="eyebrow">The idea</p>
-      <h2 id="idea-h">Ember on a dark field</h2>
-      <p class="lead">The songs are folk, and their titles are direct: “Pain”, “Undone”, “Overthinkin”, “Big Ol’ Black Dog”, “Heaven”. The brand follows that lead. One warm light on a dark ground, plain words, nothing glossy. This direction is a proposal drawn from the song titles and genre; adjust it to fit the story only you can tell.</p>
+      <h2 id="idea-h">One fox, two colours</h2>
+      <p class="lead">Everything starts from the fox mark and its two colours, Fox Orange and Ink. The supporting colours are sampled from the banner painting. Words stay plain, like the song titles: “Pain”, “Undone”, “Overthinkin”, “Big Ol’ Black Dog”.</p>
     </section>
 
     <section aria-labelledby="logo-h">
       <p class="eyebrow">Logo</p>
-      <h2 id="logo-h">Mark and wordmark</h2>
-      <p class="lead">The mark is a capital J in front of a low ember sun over a horizon line. Use the mark alone for avatars and favicons, and the wordmark where there is room for the name.</p>
+      <h2 id="logo-h">The mark</h2>
+      <p class="lead">The fox, rebuilt as a vector from the YouTube avatar and cropped to a circle the way YouTube shows it. Four versions: colour, on dark, mono ink and mono white.</p>
       <div class="logos">
-        <figure class="on-dark"><img src="brand/mark.svg" alt="Mark on dark"></figure>
-        <figure class="on-light"><img src="brand/mark-light.svg" alt="Mark on light"></figure>
-        <figure class="on-dark wide"><img src="brand/wordmark.svg" alt="Wordmark"></figure>
+        <figure style="background:#fff"><img src="brand/mark.svg" alt="Fox mark, colour"></figure>
+        <figure class="on-dark" style="background:var(--ink)"><img src="brand/mark-on-dark.svg" alt="Fox mark, on dark"></figure>
+        <figure class="on-light"><img src="brand/mark-mono-ink.svg" alt="Fox mark, mono ink"></figure>
+        <figure style="background:var(--ember)"><img src="brand/mark-mono-white.svg" alt="Fox mark, mono white"></figure>
+        <figure class="on-dark wide"><img src="brand/wordmark.svg" alt="jacobrakai wordmark"></figure>
       </div>
       <div class="cols">
         <article class="do"><h3>Do</h3><ul>
-          <li>Keep clear space of at least a quarter of the mark’s width on every side.</li>
-          <li>Use the dark mark on photos and dark grounds, the light mark on paper tones.</li>
-          <li>Write the name as one word: Jacobrakai.</li>
+          <li>Keep at least one eye-width of empty space around the mark.</li>
+          <li>Use the on-dark version on Ink and Bark, the colour version on white and Cream.</li>
+          <li>Write the name as one lowercase word in the wordmark: jacobrakai.</li>
         </ul></article>
         <article class="dont"><h3>Don’t</h3><ul>
-          <li>Recolor the sun, stretch the mark or add effects.</li>
-          <li>Place the mark smaller than 24 px.</li>
-          <li>Split or restyle the name (Jacob Rakai, JACOBRAKAI in running text).</li>
+          <li>Recolour, stretch or add effects to the fox.</li>
+          <li>Use the mark smaller than 32 px or 8 mm.</li>
+          <li>Split the name (Jacob Rakai).</li>
         </ul></article>
       </div>
     </section>
@@ -92,24 +94,29 @@
       <p class="eyebrow">Color</p>
       <h2 id="color-h">Palette</h2>
       <ul class="swatches">
-        <li><i style="background:#14110F"></i><div><b>Ink</b><code>#14110F</code><span>Backgrounds</span></div></li>
-        <li><i style="background:#1F1A17"></i><div><b>Char</b><code>#1F1A17</code><span>Cards, surfaces</span></div></li>
-        <li><i style="background:#EFE7DA"></i><div><b>Bone</b><code>#EFE7DA</code><span>Text, light grounds</span></div></li>
-        <li><i style="background:#A89F93"></i><div><b>Dusk</b><code>#A89F93</code><span>Secondary text</span></div></li>
-        <li><i style="background:#E0703A"></i><div><b>Ember</b><code>#E0703A</code><span>Accent, buttons</span></div></li>
-        <li><i style="background:#8C9A76"></i><div><b>Moss</b><code>#8C9A76</code><span>Quiet accent</span></div></li>
+        <li><i style="background:#E0732E"></i><div><b>Fox Orange</b><code>#E0732E</code><span>Core: accent, buttons</span></div></li>
+        <li><i style="background:#241A11"></i><div><b>Ink</b><code>#241A11</code><span>Core: backgrounds, text</span></div></li>
+        <li><i style="background:#F6D5BB"></i><div><b>Cream</b><code>#F6D5BB</code><span>Text on dark, light grounds</span></div></li>
+        <li><i style="background:#3E2925"></i><div><b>Bark</b><code>#3E2925</code><span>Cards, surfaces</span></div></li>
+        <li><i style="background:#CB7842"></i><div><b>Rust</b><code>#CB7842</code><span>Supporting</span></div></li>
+        <li><i style="background:#DFA362"></i><div><b>Tan</b><code>#DFA362</code><span>Supporting</span></div></li>
+        <li><i style="background:#679D9F"></i><div><b>Teal</b><code>#679D9F</code><span>Quiet accent</span></div></li>
+        <li><i style="background:#F7B956"></i><div><b>Sun</b><code>#F7B956</code><span>Highlights</span></div></li>
       </ul>
-      <p class="lead">Ember is the only loud color. Use it for one thing per screen: the main button, the link, the sun.</p>
+      <p class="lead">Fox Orange and Ink are the core pair. The other six come from the banner painting; use them for artwork and small accents, never for the main button.</p>
+      <img src="brand/banner-reference.png" alt="Banner painting, reference crop" style="margin-top:24px;border-radius:14px;border:1px solid var(--line);width:100%">
+      <p class="muted" style="margin-top:8px;font-size:.85rem">Banner art, reference size only. Use the original file for uploads and print.</p>
     </section>
 
     <section aria-labelledby="type-h">
       <p class="eyebrow">Typography</p>
-      <h2 id="type-h">Two typefaces</h2>
+      <h2 id="type-h">Type</h2>
       <div class="type">
-        <article><p class="eyebrow">Fraunces 600 · headings, titles, wordmark</p><p class="d">Big Ol’ Black Dog</p></article>
+        <article><p class="eyebrow">Inter 800, lowercase · wordmark</p><p class="d wordmark">jacobrakai</p></article>
         <article><p class="eyebrow">Inter 400 / 600 · body and interface</p><p class="b">Eleven singles, out now. Listen on Spotify, Apple Music, YouTube and more.</p></article>
+        <article><p class="eyebrow">Fraunces 600 · song titles (proposal)</p><p class="d">Big Ol’ Black Dog</p></article>
       </div>
-      <p class="lead">Both are free on Google Fonts. Song titles keep their own spelling and punctuation exactly: “Overthinkin”, “Heaven (Uncut)”, “Maybe It’s You (Live)”.</p>
+      <p class="lead">The brand sheet leaves the display face open. The website uses Fraunces for song titles as a proposal; swap it once a display face is chosen. Song titles keep their own spelling: “Overthinkin”, “Heaven (Uncut)”, “Maybe It’s You (Live)”.</p>
     </section>
 
     <section aria-labelledby="voice-h">
@@ -126,10 +133,10 @@
       <p class="eyebrow">Where it goes</p>
       <h2 id="use-h">Profile setup, the same everywhere</h2>
       <div class="cols">
-        <article><h3>Avatar</h3><ul><li>Your photo, or the mark on Ink.</li><li>Same image on every service.</li></ul></article>
-        <article><h3>Name and handle</h3><ul><li>Display name: Jacobrakai.</li><li>One handle everywhere it is available.</li></ul></article>
+        <article><h3>Avatar</h3><ul><li>The fox mark, as on YouTube now.</li><li>Same image on every service.</li></ul></article>
+        <article><h3>Name and handle</h3><ul><li>Display name: Jacobrakai. Handle: jacobrakaiser.</li><li>One handle everywhere it is available.</li></ul></article>
         <article><h3>Bio line</h3><ul><li>“Folk songs. Eleven singles out now.” plus the website link.</li></ul></article>
-        <article><h3>Cover art</h3><ul><li>Square, 3000 × 3000 px.</li><li>Title in Fraunces, one ember element at most.</li></ul></article>
+        <article><h3>Cover art</h3><ul><li>Square, 3000 × 3000 px.</li><li>Palette colours only; Fox Orange for one element at most.</li></ul></article>
       </div>
     </section>
   </main>
