@@ -457,10 +457,12 @@ ol, ul { padding: 0; list-style: none; }
   width: 100%; height: 100%;
   object-fit: cover;
   object-position: center;
+  /* Covers are 4:3 thumbnails with the square art in the middle; zoom to crop the bars. */
+  transform: scale(1.3334);
   transition: transform .6s var(--ease);
 }
 .card__cover:hover, .card__cover:focus-visible { transform: translateY(-4px) rotate(-.6deg); }
-.card__cover:hover img, .card__cover:focus-visible img { transform: scale(1.04); }
+.card__cover:hover img, .card__cover:focus-visible img { transform: scale(1.385); }
 .card__play {
   position: absolute;
   right: 10px; bottom: 10px;

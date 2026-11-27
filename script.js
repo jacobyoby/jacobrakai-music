@@ -23,7 +23,9 @@
       list: el.getAttribute('data-list'),
       title: el.getAttribute('data-title'),
       date: el.getAttribute('data-date'),
-      dateText: el.getAttribute('data-date-text')
+      dateText: el.getAttribute('data-date-text'),
+      spotify: el.getAttribute('data-spotify'),
+      apple: el.getAttribute('data-apple')
     };
   });
 
@@ -75,12 +77,14 @@
     current = index;
 
     setText('np-title', t.title);
-    setText('np-label', index === 0 ? 'Latest release' : 'Now playing');
+    setText('np-label', index === 0 ? 'Featured' : 'Now playing');
     var time = $('np-date');
     if (time) {
       time.textContent = t.dateText || '';
       if (t.date) time.setAttribute('datetime', t.date);
     }
+    if (t.spotify) setHref('np-sp', t.spotify);
+    if (t.apple) setHref('np-am', t.apple);
     setHref('np-yt', WATCH + t.id);
     setHref('np-ytm', MUSIC + t.id);
     setHref('np-list', LIST + t.list);
