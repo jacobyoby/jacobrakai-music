@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Fox Orange",
+    "hex": "#E0732E",
+    "rgb": [
+      224,
+      115,
+      46
+    ],
+    "use": "Primary. The mark's face colour (sampled from the avatar)."
+  },
+  {
+    "name": "Ink",
+    "hex": "#241A11",
+    "rgb": [
+      36,
+      26,
+      17
+    ],
+    "use": "Primary dark. Mark outline, eyes and nose; body text."
+  },
+  {
+    "name": "Cream",
+    "hex": "#F6D5BB",
+    "rgb": [
+      246,
+      213,
+      187
+    ],
+    "use": "Light ground. Raccoon whites in the banner painting."
+  },
+  {
+    "name": "Bark",
+    "hex": "#3E2925",
+    "rgb": [
+      62,
+      41,
+      37
+    ],
+    "use": "Deep brown-black of the banner's dark fur."
+  },
+  {
+    "name": "Rust",
+    "hex": "#CB7842",
+    "rgb": [
+      203,
+      120,
+      66
+    ],
+    "use": "Warm mid-tone from the banner's wood and fur."
+  },
+  {
+    "name": "Tan",
+    "hex": "#DFA362",
+    "rgb": [
+      223,
+      163,
+      98
+    ],
+    "use": "Light warm accent from the banner."
+  },
+  {
+    "name": "Teal",
+    "hex": "#679D9F",
+    "rgb": [
+      103,
+      157,
+      159
+    ],
+    "use": "Cool accent; the blue-green block in the banner."
+  },
+  {
+    "name": "Sun",
+    "hex": "#F7B956",
+    "rgb": [
+      247,
+      185,
+      86
+    ],
+    "use": "Bright accent; the yellow block in the banner."
+  }
+]
